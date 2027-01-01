@@ -9,4 +9,45 @@
 ---
 [![](https://visitcount.itsvg.in/api?id=MoizD53&icon=0&color=0)](https://visitcount.itsvg.in)
 
+ Moiz Dheela
+
+Co-Founder @ DuoKarma | Software Engineer | SaaS & AI Automation Developer
+
+I build software products and intelligent systems that solve real-world business problems.
+
+As Co-Founder of [DuoKarma](https://duokarma.in), I work on engineering and product development, transforming ideas into scalable applications, SaaS platforms and AI-powered solutions.
+
+What I Do
+
+- Software Engineering — Full-stack applications, APIs and scalable web systems.
+- SaaS Development — Building practical software products and platforms.
+- AI & Automation — Intelligent workflows, AI integrations and business process automation.
+- Business Software — ERP, CRM, management dashboards and custom solutions.
+
+Technologies
+
+Languages: TypeScript, JavaScript, Python, SQL, C, C++
+
+Frontend: React, Next.js, HTML, CSS
+
+Backend & Database: Node.js, Prisma, Supabase, Turso, MySQL, MongoDB
+
+Cloud & Infrastructure: Vercel, Cloudflare Workers, GitHub Actions
+
+### What I've Been Building
+
+- Business management and sales tracking platforms
+- GPS-based workforce tracking systems
+- Venue booking and management software
+- Education and student counselling platforms
+- AI assistants and business automation systems
+
+Connect With Me
+
+- Company:[DuoKarma](https://duokarma.in)
+- GitHub: [@MoizD53](https://github.com/MoizD53)
+
+---
+
+Engineering ideas into useful products.
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
